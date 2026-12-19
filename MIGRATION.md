@@ -4,7 +4,7 @@
 
 1. 停止使用旧程序，确保当前没有实例写入。
 2. 将原记忆目录复制到独立备份位置，保留 persona.md、episodes.json、core_facts.json、state.json。不要公开上传备份。
-3. 用新版文件夹运行 `python test_memory.py` 和 `python demo.py`。
+3. 用新版文件夹运行 `python -m unittest discover -v` 和 `python examples/demo.py`。
 4. 先复制一份旧记忆到试用目录，再将其路径交给新版 CompanionMemory。
 5. 新版会校验原 JSON，分配稳定消息和事实 ID，并在 SQLite 的一个事务中写入整体状态。
 6. 确认核心事实、近期消息和昵称正确后，重启新版验证。之后只让新版使用这份目录。

@@ -3,13 +3,21 @@ import copy
 import json
 from pathlib import Path
 import sqlite3
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 from companion_memory import CompanionMemory, ConcurrentUpdateError, QueueFullError, DAY
 from memory_tools import MemoryTools
-import test_legacy
+try:
+    from tests import test_legacy
+except ImportError:
+    import test_legacy
 
 
 class MemoryTests(unittest.TestCase):

@@ -1,6 +1,10 @@
 """Fictitious trial, temporary DB. Does not set up a real assistant or timer."""
 from pathlib import Path
+import sys
 import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from yuyi_self import Evidence,Proposal,SelfModel,trial_report
 
 

@@ -1,6 +1,10 @@
 """Offline project lifecycle with synthetic data. No API or personal files."""
 from pathlib import Path
+import sys
 from tempfile import TemporaryDirectory
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from project_memory import ProjectMemory
 
 

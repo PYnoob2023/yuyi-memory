@@ -1,19 +1,25 @@
 # 余忆 · Yuyi
 
+[![Tests](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml/badge.svg)](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
+
 为对话助手提供可检查、可更正、可迁移的外部状态：**记忆保存经历，情绪留下余波，自我模型记录有依据的认识。** 神经观察舱把事件、线索和召回路径呈现在可交互网络中。
+
+> **在线体验神经记忆观察舱（纯前端浏览器本地演示，无需后端）：** https://pynoob2023.github.io/yuyi-memory/
 
 这是模型之外的实验性 Python 项目，不修改模型权重，不证明 AI 拥有意识或真实情感。模块默认独立：**情绪尚不调整记忆寿命或召回权重，自我模型默认只观察，不注入聊天。**
 
-[English](README.en.md) · [项目说明](docs/PROJECT.md) · [宿主接入](docs/INTEGRATION.md) · [隐私边界](docs/PRIVACY.md) · [MIT License](LICENSE)
+[在线演示](https://pynoob2023.github.io/yuyi-memory/) · [English](README.en.md) · [项目说明](docs/PROJECT.md) · [宿主接入](docs/INTEGRATION.md) · [隐私边界](docs/PRIVACY.md) · [MIT License](LICENSE)
 
 ## 快速运行
 
 Python 3.10+，运行时仅用标准库。下载完整仓库，在根目录执行：
 
 ```sh
-python demo_reading.py
-python demo_emotion.py
-python demo_self.py
+python examples/demo_reading.py
+python examples/demo_emotion.py
+python examples/demo_self.py
 python -m unittest discover -v
 ```
 
@@ -80,7 +86,7 @@ python viewer/serve_neural.py
 
 打开 `http://127.0.0.1:8765`。首次在 `viewer/runtime_data/` 创建独立演示库。先复制自己的账本，再使用 `--data /path/to/memory-copy` 查看；界面可写，写入、压制、删除会修改该目录。不要同时运行多个写入实例。
 
-直接打开 `viewer/dist/index.html` 则使用独立的浏览器本地演示。装饰神经元用于视觉表现，实际事件和召回路径来自当前数据，不是生物脑扫描。
+直接打开 `viewer/dist/index.html` 或访问 [GitHub Pages 在线演示](https://pynoob2023.github.io/yuyi-memory/) 则使用独立的浏览器本地演示。装饰神经元用于视觉表现，实际事件和召回路径来自当前数据，不是生物脑扫描。
 
 ## 接入现有助手
 

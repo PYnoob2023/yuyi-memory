@@ -1,5 +1,10 @@
 """Offline demonstration: a sourced associative path and a promise lifecycle."""
+from pathlib import Path
+import sys
 import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from companion_memory import CompanionMemory
 from memory_tools import MemoryTools
 

@@ -1,6 +1,10 @@
 """Offline demonstration. Uses temporary synthetic memories only."""
 from tempfile import TemporaryDirectory
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from work_memory import WorkMemory
 from companion_memory import CompanionMemory
 from memory_scheduler import MemoryScheduler

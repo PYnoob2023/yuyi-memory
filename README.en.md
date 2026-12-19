@@ -1,13 +1,19 @@
-# Yuyi
+# Yuyi · 余忆
+
+[![Tests](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml/badge.svg)](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
 
 Inspectable external state for conversational assistants: episodic memory, simulated affect, a provisional self model and a neural-style viewer.
+
+> **Live Interactive Neural Viewer Demo (browser local-first):** https://pynoob2023.github.io/yuyi-memory/
 
 Python 3.10+, standard-library runtime. This project does not change model weights or establish consciousness or subjective feelings. Modules are independent: affect does not alter memory retention, and the self model defaults to observation without prompt injection.
 
 ```sh
-python demo_reading.py
-python demo_emotion.py
-python demo_self.py
+python examples/demo_reading.py
+python examples/demo_emotion.py
+python examples/demo_self.py
 python -m unittest discover -v
 python viewer/serve_neural.py
 ```
@@ -29,4 +35,4 @@ python -m yuyi_self --assistant assistant-1 init
 
 The host supplies model callbacks, trusted source metadata, per-user isolation and its conversation loop. There are no provider keys, messaging integrations or background tasks. Model assessment can be wrong; interface tests are not semantic-quality validation.
 
-[Project guide](docs/PROJECT.md) · [Integration](docs/INTEGRATION.md) · [Privacy](docs/PRIVACY.md) · [MIT license](LICENSE)
+[Live Demo](https://pynoob2023.github.io/yuyi-memory/) · [中文说明](README.md) · [Project guide](docs/PROJECT.md) · [Integration](docs/INTEGRATION.md) · [Privacy](docs/PRIVACY.md) · [MIT license](LICENSE)
