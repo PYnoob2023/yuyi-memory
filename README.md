@@ -1,3 +1,9 @@
+# 余忆 · 生长版 / YuYi Evolution
+
+> **可选实验分支 · 仅供评审**　[阅读设计、运行虚构案例、提出反例](evolution/README.md) · [查看原版 main](https://github.com/PYnoob2023/yuyi-memory/tree/main)
+>
+> 此分支新增独立的偏好演化实验。下方为原版说明。日常对话、记忆库和安装流程保持原样。
+
 # 余忆 · Yuyi
 
 [![Tests](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml/badge.svg)](https://github.com/PYnoob2023/yuyi-memory/actions/workflows/tests.yml)
